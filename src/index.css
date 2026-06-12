@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Outfit', 'Inter', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --color-brand-50: #FFF9FA;
+  --color-brand-100: #FFF0F3;
+  --color-brand-200: #FFE1E6;
+  --color-brand-300: #FFE4E9;
+  --color-brand-400: #FFB7C5;
+  --color-brand-500: #D65D7A;
+  --color-brand-600: #BE4B64;
+  --color-brand-700: #4A2C2A;
+  --color-brand-800: #4A2C2A;
+  --color-brand-900: #4A2C2A;
+  
+  --color-plum-50: #FFF9FA;
+  --color-plum-100: #FFE1E6;
+  --color-plum-150: #FFE1E6;
+  --color-plum-200: #FFE4E9;
+  --color-plum-300: #FFB7C5;
+  --color-plum-400: #D65D7A;
+  --color-plum-500: #D65D7A;
+  --color-plum-600: #4A2C2A;
+  --color-plum-700: #D65D7A;
+  --color-plum-850: #4A2C2A;
+  --color-plum-900: #4A2C2A;
+}
+
+body {
+  background-color: var(--color-brand-50);
+  color: var(--color-plum-900);
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbars for a soft pink aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-50);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-200);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-300);
+}
+
+/* Clean minimal style overrides for elegant text elements */
+.accent-serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
